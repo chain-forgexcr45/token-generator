@@ -32,7 +32,7 @@ Visit [ERC20 Token Generator](https://vittominacori.github.io/erc20-generator/)
 
 ### Choose your token type
 
-Choose between different token types and features
+Choose between different token types and features.
 
 ![Token Types](/images/docs/create/erc20/token-types.png)
 
@@ -50,7 +50,7 @@ Confirm your transaction using MetaMask.
 
 ### Waiting for confirmation
 
-Waiting for your transaction to be confirmed,
+Waiting for your transaction to be confirmed.
 
 ![Token Waiting](/images/docs/create/erc20/token-waiting.png)
 
